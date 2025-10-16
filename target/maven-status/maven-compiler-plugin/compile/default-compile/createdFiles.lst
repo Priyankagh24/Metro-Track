@@ -1,0 +1,6 @@
+metro\model\Station.class
+metro\alg\RouteCalculator.class
+metro\ui\MainApp.class
+metro\data\MetroData.class
+metro\model\Edge.class
+metro\alg\RouteCalculator$OptimizationMode.class
